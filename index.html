@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RERE FOOD | Lini Usaha Makanan Azfiandara Shop</title>
+  <meta name="description" content="RERE FOOD, lini usaha makanan dari Azfiandara Shop. Pesan Makaroni Schotel, Spaghetti Brulee, Risol Mayo, dan Sosis Solo lewat WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Ikon merek Instagram & TikTok (Font Awesome Brands) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#beranda" class="logo">
+        <img src="images/logo.png" alt="" class="logo__img" width="38" height="38">
+        <span>RERE FOOD</span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Menu utama">
+        <ul class="nav__list">
+          <li><a href="#beranda" class="nav__link">Beranda</a></li>
+          <li><a href="#tentang" class="nav__link">Tentang Kami</a></li>
+          <li><a href="#menu" class="nav__link">Menu</a></li>
+          <li><a href="#keunggulan" class="nav__link">Keunggulan</a></li>
+          <li><a href="#kontak" class="nav__link">Kontak</a></li>
+        </ul>
+        <a href="#menu" class="btn btn--primary nav__cta">Pesan Sekarang</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button class="cart-btn" id="open-cart" aria-label="Buka keranjang">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <span class="cart-btn__badge" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="beranda">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Nikmatnya Setiap Gigitan!</h1>
+          <p>RERE FOOD hadir sebagai pilihan makanan dan camilan untuk menemani berbagai momen kamu, dari santai di rumah sampai kumpul bersama.</p>
+          <div class="hero__buttons">
+            <a href="#menu" class="btn btn--primary">Lihat Menu</a>
+            <a href="#menu" class="btn btn--yellow">Pesan Sekarang</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__blob" aria-hidden="true"></div>
+          <div class="hero__photo img-box">
+            <!-- Foto utama: images/hero.jpg -->
+            <img src="images/hero.jpg" alt="Makanan RERE FOOD">
+            <span class="img-box__label">Foto utama:<br>images/hero.jpg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG KAMI ============ -->
+    <section class="section section--white" id="tentang">
+      <div class="container about reveal">
+        <div class="about__photo img-box">
+          <!-- Foto pendukung: images/tentang.jpg -->
+          <img src="images/tentang.jpg" alt="RERE FOOD">
+          <span class="img-box__label">Foto:<br>images/tentang.jpg</span>
+        </div>
+        <div class="about__text">
+          <h2>Kenalan dulu sama RERE FOOD</h2>
+          <p>RERE FOOD adalah lini usaha makanan dari Azfiandara Shop. Azfiandara Shop bisa kamu temukan di Instagram dan TikTok, sedangkan website ini dibuat khusus untuk RERE FOOD, supaya kamu bisa melihat menu dan memesannya dengan lebih mudah.</p>
+          <p>Kenapa pilih RERE FOOD? Harganya bersahabat, mulai dari Rp 2.500 per porsi, jadi kamu bisa mencoba beberapa menu sekaligus tanpa bikin dompet kaget. Untuk Sosis Solo, tersedia pilihan isi 3 dan isi 5, jadi kamu bisa menyesuaikan dengan kebutuhan. Semua menu bisa dipesan dalam satu keranjang dan dikirim sekali jalan.</p>
+          <p>Pilih menu yang kamu suka, masukkan ke keranjang, lalu kirim pesananmu lewat WhatsApp.</p>
+
+          <!-- Penjelasan hubungan Azfiandara Shop dan RERE FOOD -->
+          <div class="brand-link" aria-label="Hubungan Azfiandara Shop dan RERE FOOD">
+            <div class="brand-link__node">
+              <i class="fa-solid fa-store"></i>
+              <strong>Azfiandara Shop</strong>
+              <small>Instagram &amp; TikTok</small>
+            </div>
+            <i class="fa-solid fa-arrow-right brand-link__arrow" aria-hidden="true"></i>
+            <div class="brand-link__node brand-link__node--main">
+              <i class="fa-solid fa-utensils"></i>
+              <strong>RERE FOOD</strong>
+              <small>Lini makanan, website ini</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU PRODUK ============ -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Menu RERE FOOD</h2>
+          <p>Pilih menu favoritmu dan tambahkan ke keranjang.</p>
+          <p><strong>Info:</strong> Risol Mayo dan Sosis Solo juga tersedia dalam bentuk frozen (belum digoreng), dengan harga yang sama.</p>
+        </div>
+        <!-- Kartu produk dibuat otomatis oleh script.js dari daftar PRODUCTS -->
+        <div class="products" id="product-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ KEUNGGULAN ============ -->
+    <section class="section section--white" id="keunggulan">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Kenapa Pilih RERE FOOD?</h2>
+          <p>Poin di bawah bisa disesuaikan dengan informasi asli dari pemilik usaha.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature feature--yellow reveal">
+            <div class="feature__icon"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Pilihan Menu Beragam</h3>
+            <p>Ada beberapa menu yang bisa kamu pilih sesuai selera.</p>
+          </article>
+          <article class="feature feature--pink reveal">
+            <div class="feature__icon"><i class="fa-solid fa-bag-shopping"></i></div>
+            <h3>Praktis untuk Dipesan</h3>
+            <p>Pilih menu, masukkan ke keranjang, selesai.</p>
+          </article>
+          <article class="feature feature--green reveal">
+            <div class="feature__icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+            <h3>Cocok untuk Berbagai Momen</h3>
+            <p>Untuk menemani acara santai, kumpul keluarga, atau momen lainnya.</p>
+          </article>
+          <article class="feature feature--coral reveal">
+            <div class="feature__icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3>Pemesanan Mudah</h3>
+            <p>Pesanan dikirim langsung ke WhatsApp admin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="section" id="kontak">
+      <div class="container contact reveal">
+        <div>
+          <h2>Mau Pesan atau Tanya Dulu?</h2>
+          <p>Pesanan dikirim lewat WhatsApp dan dikonfirmasi oleh admin. Kamu juga bisa menghubungi admin langsung kalau ada pertanyaan.</p>
+          <p class="contact__loc"><i class="fa-solid fa-location-dot"></i> Sidorejo, Warungasem</p>
+        </div>
+        <div class="contact__actions">
+          <a href="#" class="btn btn--whatsapp" data-wa target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Chat Admin WhatsApp
+          </a>
+          <div class="contact__socials">
+            <a href="#" class="chip" data-social="instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="#" class="chip" data-social="tiktok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <h3>RERE FOOD</h3>
+        <p class="footer__slogan">Nikmatnya setiap gigitan!</p>
+        <p>RERE FOOD adalah lini usaha makanan dari Azfiandara Shop.</p>
+      </div>
+
+      <div>
+        <h4>Media Sosial</h4>
+        <div class="socials">
+          <a href="#" class="social" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+            <strong>Instagram</strong>
+            <span data-username="instagram"></span>
+          </a>
+          <a href="#" class="social" data-social="tiktok" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+            <strong>TikTok</strong>
+            <span data-username="tiktok"></span>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>WhatsApp Admin</h4>
+        <p><a href="#" data-wa target="_blank" rel="noopener" id="footer-wa"></a></p>
+        <h4>Lokasi</h4>
+        <p>Sidorejo, Warungasem</p>
+      </div>
+    </div>
+    <div class="container footer__copy">
+      <p>&copy; 2026 RERE FOOD. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============ KERANJANG (panel samping) ============ -->
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart" id="cart" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="cart__head">
+      <h3>Keranjang</h3>
+      <button class="icon-btn" id="close-cart" aria-label="Tutup keranjang"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart__items" id="cart-items"></div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Jumlah produk</span><strong id="cart-qty">0</strong></div>
+      <div class="cart__row cart__row--total"><span>Total</span><strong id="cart-total">Rp 0</strong></div>
+      <button class="btn btn--primary btn--block" id="checkout-btn">Lanjutkan Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ============ CHECKOUT (modal) ============ -->
+  <div class="modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal__box">
+      <div class="cart__head">
+        <h3 id="checkout-title">Data Pemesan</h3>
+        <button class="icon-btn" id="close-checkout" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <form id="checkout-form" novalidate>
+        <div class="field">
+          <label for="f-nama">Nama</label>
+          <input type="text" id="f-nama" name="nama" autocomplete="name" required>
+          <small class="error" data-error-for="nama"></small>
+        </div>
+        <div class="field">
+          <label for="f-wa">Nomor WhatsApp</label>
+          <input type="tel" id="f-wa" name="wa" inputmode="tel" placeholder="Contoh: 081234567890" autocomplete="tel" required>
+          <small class="error" data-error-for="wa"></small>
+        </div>
+        <div class="field">
+          <label for="f-alamat">Alamat pengiriman</label>
+          <textarea id="f-alamat" name="alamat" rows="3" required></textarea>
+          <small class="error" data-error-for="alamat"></small>
+        </div>
+        <div class="field">
+          <label for="f-catatan">Catatan tambahan (opsional)</label>
+          <textarea id="f-catatan" name="catatan" rows="2"></textarea>
+        </div>
+
+        <div class="summary" id="checkout-summary"></div>
+
+        <button type="submit" class="btn btn--whatsapp btn--block">
+          <i class="fa-brands fa-whatsapp"></i> Pesan melalui WhatsApp
+        </button>
+        <p class="form-note">Pesanan baru dikonfirmasi setelah admin membalas di WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notifikasi -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
