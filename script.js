@@ -2,19 +2,11 @@
    RERE FOOD - script.js
    ========================================================== */
 
-/* ---------- PENGATURAN (edit di sini) ---------- */
-
 // Nomor WhatsApp admin: awali 62, tanpa +, 0, atau spasi. Contoh: "6281234567890"
 const WA_NUMBER = "6285600501600";
 
 // Tampilan nomor admin di footer (placeholder)
 const WA_DISPLAY = "0856-0050-1600";
-
-// Media sosial RERE FOOD (url = alamat profil, username = teks yang ditampilkan)
-const SOCIALS = {
-  instagram: { url: "https://www.instagram.com/rere_food_", username: "@rere_food_" },
-  tiktok:    { url: "https://www.tiktok.com/@rerefood_", username: "@rerefood_" },
-};
 
 // Daftar produk. Tiap produk punya "options" (pilihan harga).
 // Satu opsi = produk dijual satuan; lebih dari satu opsi = pelanggan memilih (contoh: Sosis Solo isi 3 / isi 5).
@@ -291,14 +283,13 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") { closeCart(); closeCheckout(); setMenu(false); }
 });
 
-/* ---------- 6. Link WhatsApp & media sosial ---------- */
+/* ---------- 6. Link WhatsApp ---------- */
+// Link Instagram & TikTok ditulis langsung di index.html (class "chip" dan "social").
 document.querySelectorAll("[data-wa]").forEach((el) => {
   el.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo RERE FOOD, saya ingin bertanya.")}`;
 });
 $("#footer-wa").textContent = WA_DISPLAY;
 
-document.querySelectorAll("[data-social]").forEach((el) => { el.href = SOCIALS[el.dataset.social].url; });
-document.querySelectorAll("[data-username]").forEach((el) => { el.textContent = SOCIALS[el.dataset.username].username; });
 
 /* ---------- 7. Hamburger menu ---------- */
 const hamburger = $("#hamburger");
