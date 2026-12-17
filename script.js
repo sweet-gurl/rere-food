@@ -10,10 +10,10 @@ const WA_NUMBER = "6285600501600";
 // Tampilan nomor admin di footer (placeholder)
 const WA_DISPLAY = "0856-0050-1600";
 
-// Media sosial Azfiandara Shop
+// Media sosial RERE FOOD (url = alamat profil, username = teks yang ditampilkan)
 const SOCIALS = {
-  instagram: { url: "https://www.instagram.com/azfiandra_s", username: "@azfiandra_s" },
-  tiktok:    { url: "https://www.tiktok.com/@azfiandra._s", username: "@azfiandra._s" },
+  instagram: { url: "https://www.instagram.com/azfiandra_s", username: "RERE FOOD" },
+  tiktok:    { url: "https://www.tiktok.com/@azfiandra._s", username: "RERE FOOD" },
 };
 
 // Daftar produk. Tiap produk punya "options" (pilihan harga).
