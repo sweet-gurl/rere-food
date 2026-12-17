@@ -152,7 +152,7 @@ button, input, textarea { font: inherit; }
 .footer h4 { color: var(--white); font-size: 1.1rem; }
 .footer__slogan { font-weight: 700; color: var(--white); }
 .socials { display: flex; gap: 1.25rem; }
-.social { display: flex; flex-direction: column; align-items: center; gap: .15rem; text-decoration: none; text-align: center; font-size: .85rem; transition: transform .2s, color .2s; }
+.social { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: .15rem; text-decoration: none; text-align: center; font-size: .85rem; transition: transform .2s, color .2s; }
 .social i { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: .25rem; border-radius: 16px; background: rgba(255, 255, 255, .1); font-size: 1.8rem; color: var(--white); }
 .social:hover { transform: translateY(-4px); color: var(--yellow); }
 .social:hover i { background: var(--coral); }
